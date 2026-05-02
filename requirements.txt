@@ -1,0 +1,11 @@
+opencv-python
+mediapipe>=0.10.30
+pyautogui
+pyttsx3
+vosk
+sounddevice
+numpy
+SpeechRecognition
+google-generativeai
+python-dotenv
+pillow
